@@ -1,0 +1,8 @@
+seatable/mariadb/*
+seatable/db-data/*
+seatable/logs/*
+seatable/pids/*
+seatable/seafile-data/*
+seatable/seahub-data/*
+seatable/storage-data/*
+.idea/*
