@@ -1,8 +1,8 @@
 # Установка Seatable
 
-https://docs.docker.com/desktop/
-https://hub.docker.com/r/seatable/seatable-developer
-https://admin.seatable.com/configuration/environment-variables/
+- [Docker Desktop](https://docs.docker.com/desktop/)
+- [Seatable](https://hub.docker.com/r/seatable/seatable-developer)
+- [Переменные окружения Seatbale](https://admin.seatable.com/configuration/environment-variables/)
 
 ```bash
 docker-compose up -d
